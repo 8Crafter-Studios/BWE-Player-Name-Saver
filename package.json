@@ -1,0 +1,11 @@
+{
+    "name": "bweplayernamesaver",
+    "version": "1.0.0",
+    "license": "MIT",
+    "type": "module",
+    "dependencies": {
+        "@minecraft/common": "1.1.0",
+        "@minecraft/server": "1.7.0"
+    },
+    "private": true
+}

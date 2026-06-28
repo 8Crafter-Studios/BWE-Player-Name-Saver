@@ -1,0 +1,36 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Bedrock World Editor - Player Name Saver (1.20.50+)",
+        "description": "Saves player's names to the world's dynamic properties so that Bedrock World Editor can display the names of those players. Supports 1.20.50 and above.",
+        "min_engine_version": [1, 20, 50],
+        "uuid": "9736e748-93a5-4306-ba68-ac6af30c44b2",
+        "version": [1, 0, 0]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "2950ef7b-980a-4dba-97e9-954aeb93ad1c",
+            "version": [1, 0, 0]
+        },
+        {
+            "type": "script",
+            "language": "javascript",
+            "uuid": "ea5e6c82-a1e7-4c12-ad26-03363d03a151",
+            "version": [1, 0, 0],
+            "entry": "scripts/main.js"
+        }
+    ],
+    "dependencies": [
+        {
+            "module_name": "@minecraft/server",
+            "version": "1.7.0"
+        }
+    ],
+    "metadata": {
+        "authors": ["8Crafter"],
+        "license": "MIT",
+        "product_type": "addon",
+        "url": "https://github.com/8Crafter-Studios/Bedrock-World-Editor"
+    }
+}
